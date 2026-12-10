@@ -1,5 +1,9 @@
 # FILMROOM
 
+FILMROOM 是一間在瀏覽器裡使用的底片調色室。匯入照片後，可以試用不同 LUT、調整強度、比對原圖並匯出 PNG。照片在瀏覽器本機處理。
+
+[開啟調色室](https://gord992001.github.io/filmroom-pages/)
+
 Browser-local photo LUT editor. Traditional Chinese UI. Static HTML/CSS/JS, no dependencies or build step.
 
 ## Run
